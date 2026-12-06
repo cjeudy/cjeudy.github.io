@@ -14,6 +14,7 @@ permalink: /talks
 <span class="talkLocation">December 09th, 2026 | 12:10 -- 12:30 | Hong-Kong, China</span>  
 <span class="talkEvent">[Asiacrypt 2026](https://asiacrypt.iacr.org/2026/)</span>  
 <span class="talkAuthor">Corentin Jeudy</span>  
+<a href="/assets/slides/2026-12-09_Asiacrypt_Tag-Friendly_Lattice_Sampler_and_Applications.pdf" target="_blank" style="text-decoration: none;"><button class="mybutton" onmouseover="this.style.backgroundColor='#337076'; this.style.color='#FFFFFF'; this.querySelector('span').style.paddingRight = '12px'; this.querySelector('span').querySelector('span').style.opacity = '1'; this.querySelector('span').querySelector('span').style.right = '0';" onmouseout="this.style.backgroundColor='#FFFFFF'; this.style.color='#337076'; this.querySelector('span').style.paddingRight = '0'; this.querySelector('span').querySelector('span').style.opacity = '0'; this.querySelector('span').querySelector('span').style.right = '-20px';"><span style="cursor: pointer; display: inline-block; position: relative; transition: 0.5s; font-size: 16px;">Slides <span style="position: absolute; opacity: 0; top: 0; right: -20px; transition: 0.5s;">&#xbb;</span></span></button></a>  
 
 **Lattice Group Signatures, Revisited**  
 <span class="talkLocation">December 10th, 2026 | 15:00 -- 15:20 | Hong-Kong, China</span>  
