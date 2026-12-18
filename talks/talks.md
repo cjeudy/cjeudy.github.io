@@ -4,11 +4,19 @@ title: "Talks"
 permalink: /talks
 ---
 
-[<span class="mydate">Upcoming</span>](/talks#upcoming) [<span class="mydate">2026</span>](/talks#2026) [<span class="mydate">2025</span>](/talks#2025) [<span class="mydate">2024</span>](/talks#2024) [<span class="mydate">2023</span>](/talks#2023) [<span class="mydate">2022</span>](/talks#2022) [<span class="mydate">2021</span>](/talks#2021)  
+<!-- [<span class="mydate">Upcoming</span>](/talks#upcoming)  -->
+[<span class="mydate">2026</span>](/talks#2026) [<span class="mydate">2025</span>](/talks#2025) [<span class="mydate">2024</span>](/talks#2024) [<span class="mydate">2023</span>](/talks#2023) [<span class="mydate">2022</span>](/talks#2022) [<span class="mydate">2021</span>](/talks#2021)  
 
 <br>
 
-### Upcoming 
+<!-- ### Upcoming 
+
+
+
+<br>
+<br> -->
+
+### 2026
 
 **Tag-Friendly Lattice Sampler and Applications**  
 <span class="talkLocation">December 09th, 2026 | 12:10 -- 12:30 | Hong-Kong, China</span>  
@@ -19,12 +27,7 @@ permalink: /talks
 **Lattice Group Signatures, Revisited**  
 <span class="talkLocation">December 10th, 2026 | 15:00 -- 15:20 | Hong-Kong, China</span>  
 <span class="talkEvent">[Asiacrypt 2026](https://asiacrypt.iacr.org/2026/)</span>  
-<span class="talkAuthor">Paul Delhom</span>  
-
-<br>
-<br>
-
-### 2026
+<span class="talkAuthor">Presented by Paul Delhom</span>  
 
 **Design of Advanced Post-Quantum Signatures**  
 <span class="talkLocation">June 05th, 2026 | 10:10 -- 11:30 | Nancy, France</span>  
